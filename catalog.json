@@ -1,0 +1,164 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iPhone 14 (128 GB)",
+      "desc": "Apple iPhone 14 Blue",
+      "price": 67999,
+      "image": "https://picsum.photos/600?random=101",
+      "link": "https://www.amazon.in/"
+    },
+    {
+      "id": 2,
+      "name": "Samsung Galxy M14 5G",
+      "desc": "6000mAh battery 5nm ",
+      "price": 12999,
+      "image": "https://picsum.photos/600?random=102",
+      "link": "https://www.flipkart.com/"
+    },
+    {
+      "id": 3,
+      "name": "Realme Narzo 60x 5G",
+      "desc": "50MP Camera | 5000 mAh",
+      "price": 11999,
+      "image": "https://picsum.photos/600?random=103",
+      "link": "https://www.myntra.com/"
+    },
+    {
+      "id": 4,
+      "name": "Redmi Note 12 5G",
+      "desc": "Snapdragon | AMOLED",
+      "price": 14999,
+      "image": "https://picsum.photos/600?random=104",
+      "link": "https://www.meesho.com/"
+    },
+    {
+      "id": 5,
+      "name": "Poco X5 5G",
+      "desc": "48MP Camera | 5000 mAh",
+      "price": 14999,
+      "image": "https://picsum.photos/600?random=105",
+      "link": "https://www.ajio.com/"
+    },
+    {
+      "id": 6,
+      "name": "Boat Airdopes 141",
+      "desc": "42 Hours Playback",
+      "price": 1199,
+      "image": "https://picsum.photos/600?random=106",
+      "link": "https://www.amazon.in/"
+    },
+    {
+      "id": 7,
+      "name": "Boat Airdopes 121v2",
+      "desc": "Lightweight | Deep Bass",
+      "price": 899,
+      "image": "https://picsum.photos/600?random=107",
+      "link": "https://www.flipkart.com/"
+    },
+    {
+      "id": 8,
+      "name": "Noise ColorFit Pulse 2",
+      "desc": "Big Display | Smartwatch",
+      "price": 1499,
+      "image": "https://picsum.photos/600?random=108",
+      "link": "https://www.myntra.com/"
+    },
+    {
+      "id": 9,
+      "name": "Fire-Boltt Ninja 3",
+      "desc": "HD Display | Smartwatch",
+      "price": 1299,
+      "image": "https://picsum.photos/600?random=109",
+      "link": "https://www.meesho.com/"
+    },
+    {
+      "id": 10,
+      "name": "HP Laptop 15s",
+      "desc": "i3 12th Gen | 8GB RAM",
+      "price": 37999,
+      "image": "https://picsum.photos/600?random=110",
+      "link": "https://www.ajio.com/"
+    },
+    {
+      "id": 11,
+      "name": "Lenovo IdeaPad Slim 3",
+      "desc": "Ryzen 5 | 8GB RAM",
+      "price": 39999,
+      "image": "https://picsum.photos/600?random=120",
+      "link": "https://www.amazon.in/"
+    },
+    {
+      "id": 12,
+      "name": "Asus VivoBook 15",
+      "desc": "i5 11th Gen | 512GB SSD",
+      "price": 45999,
+      "image": "https://picsum.photos/600?random=112",
+      "link": "https://www.flipkart.com/"
+    },
+    {
+      "id": 13,
+      "name": "Dell Inspiron 3525",
+      "desc": "Ryzen 5 | 8GB | 512GB",
+      "price": 42999,
+      "image": "https://picsum.photos/600?random=113",
+      "link": "https://www.myntra.com/"
+    },
+    {
+      "id": 14,
+      "name": "Sony WH-CH520",
+      "desc": "Wireless Headphones",
+      "price": 4499,
+      "image": "https://picsum.photos/600?random=114",
+      "link": "https://www.meesho.com/"
+    },
+    {
+      "id": 15,
+      "name": "JBL Tune 760NC",
+      "desc": "Active Noise Cancelling",
+      "price": 5999,
+      "image": "https://picsum.photos/600?random=115",
+      "link": "https://www.ajio.com/"
+    },
+    {
+      "id": 16,
+      "name": "Samsung M32",
+      "desc": "6000mAh | FHD+ Super AMOLED",
+      "price": 10999,
+      "image": "https://picsum.photos/600?random=116",
+      "link": "https://www.amazon.in/"
+    },
+    {
+      "id": 17,
+      "name": "Vivo Y17s",
+      "desc": "50MP Dual Camera",
+      "price": 12999,
+      "image": "https://picsum.photos/600?random=117",
+      "link": "https://www.flipkart.com/"
+    },
+    {
+      "id": 18,
+      "name": "Oppo A17",
+      "desc": "5000mAh | Stylish Design",
+      "price": 12499,
+      "image": "https://picsum.photos/600?random=118",
+      "link": "https://www.myntra.com/"
+    },
+    {
+      "id": 19,
+      "name": "Boat Rockerz 550",
+      "desc": "Bluetooth Over-Ear",
+      "price": 1499,
+      "image": "https://picsum.photos/600?random=119",
+      "link": "https://www.meesho.com/"
+    },
+    {
+      "id": 20,
+      "name": "Acer Aspire 3",
+      "desc": "Ryzen 3 | 8GB RAM",
+      "price": 32999,
+      "image": "https://picsum.photos/600?random=120",
+      "link": "https://www.ajio.com/"
+    }
+  ]
+}
